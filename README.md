@@ -3,7 +3,9 @@
 An isolated internal virtual network lab built using Oracle VM VirtualBox on the CorpNet network (192.168.10.0/24) with static IPv4 configuration, Windows Defender Firewall (ICMPv4-In) rule setup, and ping connectivity testing.
 
 ### 1. VirtualBox Virtual Machines (CorpNet)
-![VirtualBox VMs](images/virtualbox-vms.png-01.png)
+<img width="1527" height="853" alt="virtualbox-vms bng- 01" src="https://github.com/user-attachments/assets/93347edd-9422-4a69-a9ac-fbf039f3baf0" />
+
+
 
 ### 2. Server Static IPv4 (192.168.10.1)
 ![Server IP](images/server-ip.png-02.png)
